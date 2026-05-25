@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "25897102193",
+    "project_id": "expense-manager-4641b",
+    "storage_bucket": "expense-manager-4641b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:25897102193:android:862c440845509bd6b364d0",
+        "android_client_info": {
+          "package_name": "com.example.doanptud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8xI_rA2IAFLb_cXyJdmKf2Vecqmz-jFg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
